@@ -1,59 +1,19 @@
-# Practical 7: API Integration
+# React + Vite
 
-## Aim
-To fetch data from a public API and display it in a React application.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-## Description
-In this practical, we integrate a public API with a React application using the Fetch API and the `useEffect()` hook.
+Currently, two official plugins are available:
 
-We use JSONPlaceholder, a free fake online REST API, to fetch data in JSON format and display it on the webpage.
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## API Used
-- **API Name:** JSONPlaceholder
-- **API URL:** https://jsonplaceholder.typicode.com/users
-- **Method:** GET
+## React Compiler
 
-## Technologies Used
-- HTML
-- CSS
-- JavaScript
-- React.js
-- Fetch API
-- JSONPlaceholder API
+The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
 
-## Features
-- Fetch data from a public API.
-- Display API data in a list or cards.
-- Show a Loading message while fetching data.
-- Display an error message if the API request fails.
-- Use React `useState()` to manage application state.
-- Use React `useEffect()` to fetch data.
+Note: This will impact Vite dev & build performances.
+You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
 
-## Steps to Run the Project
+## Expanding the ESLint configuration
 
-1. Open the project folder in VS Code.
-2. Open the terminal.
-3. Install dependencies:
-
-   ```bash
-   npm install
-   ```
-
-4. Start the React application:
-
-   ```bash
-   npm run dev
-   ```
-
-5. Open the local URL shown in the terminal in your browser.
-
-## Expected Output
-The React application fetches user details from JSONPlaceholder API and displays them on the webpage.
-
-The application also displays:
-- Loading message while fetching data.
-- User details after successful fetching.
-- Error message if the API request fails.
-
-## Conclusion
-In this practical, we learned how to integrate a public API with a React application, fetch JSON data using Fetch API and `useEffect()`, and display the data using React components.
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
